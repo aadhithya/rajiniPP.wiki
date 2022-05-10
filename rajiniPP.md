@@ -2,7 +2,9 @@
 
 Welcome to the rajini++ wiki! rajini++ (a.k.a rajiniPP, pronounced rajini plus plus) is a simple programming language created as a hobby project and dedicated to the one and only Superstar. The language, inspired by [ArnoldC](https://github.com/lhartikk/ArnoldC), has its syntax based on the iconic dialogues of Superstar Rajinikanth. This wiki acts as the official guide to the rajini++ programming language.
 
-This project is an interpreter for the rajini++ language written in python🐍. Simply put, the project parses the rajini++ code, converts it to its equivalent python code and executes it.
+rajini++(a.k.a rajiniPP) is the programming language and `rajinipp` is the interpreter for the rajini++ programming language.
+
+This project develops the `rajinipp` interpreter for the rajini++ language and is written written in python🐍. Simply put, the project parses the rajini++ code, converts it to its equivalent python code and executes it.
 
 
 ## Installation
@@ -17,6 +19,21 @@ This project is an interpreter for the rajini++ language written in python🐍. 
 The pre-built wheels will soon be made available on GitHub and elsewhere.
 
 ## The rajini++ Language
+### rajini++ program files
+rajini++ programs are stored in files with the `.rpp` extension.
+
+### Running rajini++ programs
+the `rajinipp` package needs to be installed in order to run rajini++ programs.
+- rajini++ programs can be run using the following commands:
+    - `rajinipp run path/to/program.rpp` (or)
+    - `python -m rajinipp run path/to/program.rpp`
+where the program to run is stored in the `path/to/program.rpp` file.
+
+- The `rajinipp` package also allows users to see the the tokens from the lever. This can be achieved using the following command:
+    - `rajinipp tokenize path/to/program.rpp` (or)
+    - `python -m rajinipp tokenize path/to/program.rpp`
+- More about the `rajinipp` package coming soon.
+
 ### Main method
 Every rajini++ program resides within the main method. The main method is of the form:
 ```
