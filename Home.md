@@ -1,6 +1,6 @@
 ![25074835_10155813718636544_911774488700200074_o](https://user-images.githubusercontent.com/6749212/167594588-676a979f-3b82-4dda-abc8-099a47b1cea2.jpg)
 
-Welcome to the rajini++ wiki! rajini++ (a.k.a rajiniPP, pronounced rajini plus plus) is a simple programming language created as a hobby project and dedicated to the one and only Superstar. The language, inspired by [ArnoldC](https://github.com/lhartikk/ArnoldC), has its syntax based on the iconic dialogues of Superstar Rajinikanth. This wiki acts as the official guide to the rajini++ programming language.
+Welcome to the rajini++ wiki! rajini++ (a.k.a rajiniPP, pronounced rajini plus plus) is a simple programming language created as a hobby project and dedicated to the one and only Superstar. The language has its syntax based on the iconic dialogues of Superstar Rajinikanth. This wiki acts as the official guide to the rajini++ programming language.
 
 rajini++(a.k.a rajiniPP) is the programming language and `rajinipp` is the interpreter for the rajini++ programming language.
 
@@ -39,12 +39,12 @@ Every rajini++ program resides within the main method. The main method is of the
 ```
 LAKSHMI START
 [statements]
-KATHAM KATHAM
+MAGIZHCHI
 ```
 
 where,
 - `LAKSHMI START`: denotes the start of the main method.
-- `KATHAM KATHAM`: denotes the end of the main method.
+- `MAGIZHCHI`: denotes the end of the main method.
 
 ## Statements
 - Every statement in the rajini++ language terminates with a semicolon(`;`).
@@ -53,6 +53,19 @@ where,
 
 ## Features
 rajini++ currently supports the following features:
+
+### Comments
+- rajini++ supports single line comments.
+- lines beginning with `!!` are treated as comments and are ignored by the interpreter.
+
+Example:
+```
+LAKSHMI START
+!! This is a comment and is ignored by the rajinipp interpreter.
+DOT "Hello, world!";
+MAGIZHCHI
+```
+will output `Hello, world!` to the console.
 ### Printing
 The statement `DOT` can be used to print variables, strings, etc.
 
@@ -60,13 +73,13 @@ The statement `DOT` can be used to print variables, strings, etc.
 ```
 LAKSHMI START
 DOT "Hello, world!";
-KATHAM KATHAM
+MAGIZHCHI
 ```
 will print `Hello, world!` to the console.
 
 #### Printing expressions
 - when printing an expression, rajini++ will automatically evaluate the expression before printing it.
-- Example: `DOT 5*5;` will output `25` to the console.
+- Example: `DOT 5*5;` will output `25.0` to the console.
 
 #### Printing multiple expressions/variables
 - rajini++ also supports printing multiple variables/epressions using the same `DOT` statement. This can be done by specifying the expressions/variables one after the other separated by a space.
@@ -76,20 +89,77 @@ will print `Hello, world!` to the console.
 will output `Hello, world! 5 + 5=10.0` to the console.
 
 
-### Declaring Variables
-- rajini++ supports variables of type `string` and `number`. Akin to javascript, all numbers are implicitly represented as `float`. 
-- A value has to be assigned to a variable whenever it is created.
+### Variables
+- rajini++ supports variables of type `boolean`,  `string` and `number`. 
+
 - **NOTE**: Variable names can only contain small letters!
+  
+#### Declaring a variable
+- whenever a variable is declared, its initial value must be set.
 - Variables can be created using the following command: `AANDAVAN SOLLRAN <variable-name> ARUNACHALAM SEIYARAN <value>;`
 
-- Example program:
+#### Accessing variables
+- Variavles can be accessed using their names.
+
+#### Assigning values to existing variables
+- new values can be assigned to existing variables using the following command:
+
+    `<variable-name> BHAJJI SAAPDU <new-value>;`
+
+Example program:
 ```
 LAKSHMI START
+!! declare a variable.
 AANDAVAN SOLLRAN myvar ARUNACHALAM SEIYARAN 25;
+
+!! access variable and print its value.
 DOT "myvar = " myvar;
-KATHAM KATHAM
+
+!! assign new value to variable.
+myvar BHAJJI SAAPDU 100;
+DOT "new myvar = " myvar;
+MAGIZHCHI
 ```
-will output `myvar = 25` to the console.
+will output the following:
+
+```
+myvar = 25.0
+new myvar = 100.0
+```
+
+#### Boolean variables
+- rajini++ supports boolean variables.
+- The term `True` evaluates to true and the term `False` evaluates to false.
+  
+Example:
+```
+LAKSHMI START
+!! declare a boolean variable with value True.
+AANDAVAN SOLLRAN truevar ARUNACHALAM SEIYARAN True;
+
+!! declare a boolean variable with value False.
+AANDAVAN SOLLRAN falsevar ARUNACHALAM SEIYARAN False;
+
+DOT "truevar = " truevar;
+DOT "falsevar = " falsevar;
+
+MAGIZHCHI
+```
+will output the following:
+```
+truevar = True
+falsevar = False
+```
+
+#### String variables
+- rajini++ supports string variables.
+- anything enclosed within double quotes (`"`) is evaluated as a string.
+- example: `"Hello String"` evaluates to a String.
+
+#### Number variables
+- Currently, rajinipp supports only integer numbers, but all numbers are implicitly represented as `float`.
+- example `42` evaluates to a number. 
+
 
 ### Arithmetic Operations
 rajini++ supports all basic math ops: add(`+`), subtract(`-`), multiply(`*`), divide(`/`) and modulo(`%`).
@@ -98,17 +168,22 @@ rajini++ supports all basic math ops: add(`+`), subtract(`-`), multiply(`*`), di
 
 ```
 LAKSHMI START
+!! addition operation
 AANDAVAN SOLLRAN addvar ARUNACHALAM SEIYARAN 25 + 15;
+!! subtraction operation
 AANDAVAN SOLLRAN subvar ARUNACHALAM SEIYARAN 25 - 15;
+!! multiplication operation
 AANDAVAN SOLLRAN mulvar ARUNACHALAM SEIYARAN 5 * 5;
+!! division operation
 AANDAVAN SOLLRAN divvar ARUNACHALAM SEIYARAN 5 / 5;
+!! modulo operation
 AANDAVAN SOLLRAN modvar ARUNACHALAM SEIYARAN 51 / 5;
 DOT "addvar = " addvar;
 DOT "subvar = " subvar;
 DOT "mulvar = " mulvar;
 DOT "divvar = " divvar;
 DOT "modvar = " modvar;
-KATHAM KATHAM
+MAGIZHCHI
 ```
 will output the following to the  console:
 ```
