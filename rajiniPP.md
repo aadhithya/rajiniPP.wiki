@@ -8,7 +8,7 @@ This project develops the `rajinipp` interpreter for the rajini++ language and i
 
 
 ## Installation
-- currently, the only way to install rajini++ is to clone the repo and build and install the wheel yourself. You need to have at least python 3.8 installed.
+- currently, the only way to install the rajinipp interpreter is to clone the repo and build and install the wheel yourself. You need to have at least python 3.8 installed.
 - clone project: `git clone https://github.com/aadhithya/rajiniPP.git`
 - change directory to rajiniPP: `cd rajiniPP`
 - We use [poetry](https://github.com/python-poetry/poetry) to manage dependencies. install poetry: `pip install poetry`
