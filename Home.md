@@ -97,6 +97,7 @@ will output `Hello, world! 5 + 5=10.0` to the console.
 #### Declaring a variable
 - whenever a variable is declared, its initial value must be set.
 - Variables can be created using the following command:
+  
    `AANDAVAN SOLLRAN <variable-name> ARUNACHALAM SEIYARAN <value>;`
 
 #### Accessing variables
