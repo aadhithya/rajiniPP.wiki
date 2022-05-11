@@ -108,7 +108,7 @@ will output `Hello, world! 5 + 5=10.0` to the console.
 
     `<variable-name> BHAJJI SAAPDU <new-value>;`
 
-Example program:
+**Example program**:
 ```
 LAKSHMI START
 !! declare a variable.
@@ -133,7 +133,7 @@ new myvar = 100.0
 - rajini++ supports boolean variables.
 - The term `True` evaluates to true and the term `False` evaluates to false.
   
-Example:
+**Example**:
 ```
 LAKSHMI START
 !! declare a boolean variable with value True.
@@ -159,14 +159,19 @@ falsevar = False
 - example: `"Hello String"` evaluates to a String.
 
 #### Number variables
-- Currently, rajinipp supports only integer numbers, but all numbers are implicitly represented as `float`.
-- example `42` evaluates to a number. 
+- rajini++ supports integer and decimal numbers, but all numbers are implicitly represented as `float32`.
+- example: `420` and `4.20` evaluates to a number. 
 
 
 ### Arithmetic Operations
-rajini++ supports all basic math ops: add(`+`), subtract(`-`), multiply(`*`), divide(`/`) and modulo(`%`).
+rajini++ supports all basic math ops: 
+- Addition: `+`
+- Subtraction: `-`
+- Multiplication: `*`
+- Divison: `/`
+- Modulo: `%`
 
-- Example: math ops between two numbers and assigning it to a variable:
+**Example** - math ops between two numbers and assigning it to a variable:
 
 ```
 LAKSHMI START
@@ -194,4 +199,48 @@ subvar = 10.0
 mulvar = 25.0
 divvar = 1.0
 modvar = 1.0
+```
+
+## Logical Operations
+rajini++ rupports the following logical operations:
+- Greater Than (GT): `>`
+- Less Than (LT): `<`
+- Greater Than Equal To (GTE): `>=`
+- Lesser Than Equal To (LTE): `<=`
+- Equal To (EQ): `==`
+- Not Equal To (NEQ): `!=`
+
+**Example Program**:
+
+```
+LAKSHMI START
+!! Declare variables
+AANDAVAN SOLLRAN x ARUNACHALAM SEIYARAN 5.5;
+AANDAVAN SOLLRAN y ARUNACHALAM SEIYARAN 15;
+AANDAVAN SOLLRAN a ARUNACHALAM SEIYARAN x;
+AANDAVAN SOLLRAN b ARUNACHALAM SEIYARAN y;
+
+!! print variables
+DOT "x: " x "y: " y;
+DOT "a: " a "b: " b;
+
+!! Test Logical Operations
+DOT "x > y: " x > y;
+DOT "x >= y: " x >= y;
+DOT "x < y: " x < y;
+DOT "x <= y: " x <= y;
+DOT "x == a: " x == a;
+DOT "x != b: " x != b;
+MAGIZHCHI
+```
+will result in the following output:
+```
+x:  5.5 y:  100.0
+a:  5.5 b:  100.0
+x > y:  False
+x >= y:  False
+x < y:  True
+x <= y:  True
+x == a:  True
+x != b:  True
 ```
