@@ -244,3 +244,64 @@ x <= y:  True
 x == a:  True
 x != b:  True
 ```
+
+## Program Flow Control
+rajini++ supports the following basic program flow control:
+### If statements
+if statements in rajini++ has the following syntax:
+
+```
+EN PEAR MANICKAM <condition> {
+    <statements>
+} KATHAM KATHAM;
+```
+- Nesting of if statements is also supported and has the following syntax:
+
+```
+EN PEAR MANICKAM <condition> {
+    EN PEAR MANICKAM <condition> {
+       .
+       .
+       .
+    } KATHAM KATHAM;
+} KATHAM KATHAM;
+```
+
+Example Program:
+```
+LAKSHMI START
+
+!! Declare variable.
+AANDAVAN SOLLRAN x ARUNACHALAM SEIYARAN 15;
+
+!! if statement.
+DOT "Example: If Statement";
+EN PEAR MANICKAM x > 10{
+    DOT "x (" x ") is larger than 10!"; 
+} KATHAM KATHAM;
+
+DOT "";
+
+!! Nested if statement.
+DOT "Example: Nested If Statement";
+EN PEAR MANICKAM x > 14{
+    DOT "Outer if statement"; 
+    EN PEAR MANICKAM x == 15{
+        DOT "Inner if statement."; 
+        DOT "x (" x ") is equal to 15!"; 
+    } KATHAM KATHAM;
+} KATHAM KATHAM;
+
+MAGIZHCHI
+```
+
+The above program has the following output:
+```
+Example: If Statement
+x ( 15.0 ) is larger than 10!
+
+Example: Nested If Statement
+Outer if statement
+Inner if statement.
+x ( 15.0 ) is equal to 15!
+```
