@@ -1,6 +1,7 @@
-![25074835_10155813718636544_911774488700200074_o](https://user-images.githubusercontent.com/6749212/167594588-676a979f-3b82-4dda-abc8-099a47b1cea2.jpg)
 
-Welcome to the rajini++ wiki! rajini++ (a.k.a rajiniPP, pronounced rajini plus plus) is a simple programming language created as a hobby project and dedicated to the one and only Superstar. The language has its syntax based on the iconic dialogues of Superstar Rajinikanth. This wiki acts as the official guide to the rajini++ programming language.
+![banner_thin](https://user-images.githubusercontent.com/6749212/168450952-8a884618-f075-45b7-ba17-762f3ebcab95.png)
+
+Welcome to the rajini++ wiki! rajini++ (a.k.a rajiniPP, pronounced _rajini plus plus_) is a simple programming language created as a hobby project and dedicated to the one and only Superstar. The language has its syntax based on the iconic dialogues of Superstar Rajinikanth. This wiki acts as the official guide to the rajini++ programming language.
 
 rajini++(a.k.a rajiniPP) is the programming language and `rajinipp` is the interpreter for the rajini++ programming language.
 
@@ -8,15 +9,12 @@ This project develops the `rajinipp` interpreter for the rajini++ language and i
 
 
 ## Installation
-- currently, the only way to install the rajinipp interpreter is to clone the repo and build and install the wheel yourself. You need to have at least python 3.8 installed.
-- clone project: `git clone https://github.com/aadhithya/rajiniPP.git`
-- change directory to rajiniPP: `cd rajiniPP`
-- We use [poetry](https://github.com/python-poetry/poetry) to manage dependencies. install poetry: `pip install poetry`
-- generate wheel: `poetry build`
-- install rajini++: `pip install dist/rajinipp-0.0.1-py3-none-any.whl`
+- rajinipp requires **python >= 3.8**. Install python from [here](https://www.python.org/downloads/).
+- Install the rajini++ interpreter using the following command:
+  `pip install rajinipp`
+
 - test installation: `rajinipp version`
 
-The pre-built wheels will soon be made available on GitHub and elsewhere.
 
 ## The rajini++ Language
 ### rajini++ program files
