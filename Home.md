@@ -15,22 +15,37 @@ This project develops the `rajinipp` interpreter for the rajini++ language and i
 
 - test installation: `rajinipp version`
 
-
-## The rajini++ Language
-### rajini++ program files
+## rajini++ program files
 rajini++ programs are stored in files with the `.rpp` extension.
 
-### Running rajini++ programs
+## Running rajini++ programs
 the `rajinipp` package needs to be installed in order to run rajini++ programs.
 - rajini++ programs can be run using the following commands:
     - `rajinipp run path/to/program.rpp` (or)
     - `python -m rajinipp run path/to/program.rpp`
 where the program to run is stored in the `path/to/program.rpp` file.
 
-- The `rajinipp` package also allows users to see the the tokens from the lever. This can be achieved using the following command:
-    - `rajinipp tokenize path/to/program.rpp` (or)
-    - `python -m rajinipp tokenize path/to/program.rpp`
-- More about the `rajinipp` package coming soon.
+## Using the rajinipp interpreter
+Apart from being able to run rajini++ programs, `rajinipp` also has a tokenizer and an interactive shell(rajinipp>=0.2.0). 
+
+The following are the features/commands supported by the rajinipp package:
+
+### `run`
+- The `run` command is used to run a rajini++ program.
+  - Example: `rajinipp run path/to/program.rpp`
+
+### `tokenize`
+- The `tokenize` command tokenizes the input program and prints the tokens to the command line.
+  - Example: `rajinipp tokenize path/to/program.rpp`
+
+### `shell`
+- The `shell` command begins an interactive shell to try out rajini++ commands.
+- **NOTE**: The shell uses a simplified parser and currently only supports a subset of the features of the full parser used to parse programs.
+- start the shell with the `rajinipp shell` command.
+  
+
+## The rajini++ Language
+The following are the main code constructs supported by rajini++:
 
 ### Main method
 Every rajini++ program resides within the main method. The main method is of the form:
