@@ -208,7 +208,7 @@ rajini++ rupports the following logical operations:
 - Equal To (EQ): `==`
 - Not Equal To (NEQ): `!=`
 
-**Example Program**:
+Example Program:
 
 ```
 LAKSHMI START
@@ -302,4 +302,41 @@ Example: Nested If Statement
 Outer if statement
 Inner if statement.
 x ( 15.0 ) is equal to 15!
+```
+
+### If-Else Statements
+if-else statements  in rajini++ build on top of if statements and has the following syntax:
+
+```
+EN PEAR MANICKAM <condition> {
+    <if statements>
+} ENAKKU INNURU PEAR IRUKKU {
+    <else statements>
+} KATHAM KATHAM;
+```
+
+Example Program:
+```
+LAKSHMI START
+!! Declare variable
+AANDAVAN SOLLRAN x ARUNACHALAM SEIYARAN 5;
+
+DOT "Example: If-Else Statement";
+
+!! if statement.
+EN PEAR MANICKAM x > 10{
+    DOT "x (" x ") is larger than 10!";
+} !! else statement.
+ENAKKU INNURU PEAR IRUKKU{
+    DOT "x (" x ") is less than 10!";
+} KATHAM KATHAM;
+
+MAGIZHCHI
+```
+
+will output the following to the console:
+
+```
+Example: If-Else Statement
+x ( 5.0 ) is less than 10!
 ```
