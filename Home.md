@@ -40,9 +40,11 @@ The following are the features/commands supported by the rajinipp package:
 
 ### `shell`
 - The `shell` command begins an interactive shell to try out rajini++ commands.
-- **NOTE**: The shell uses a simplified parser and currently only supports a subset of the features of the full parser used to parse programs.
+- **NOTE**: The shell uses a simplified parser and currently only supports a subset of the features of the full parser used to parse programs [conditional statements, loops not supported].
 - start the shell with the `rajinipp shell` command.
+Example:
   
+![rajinipp shell](https://user-images.githubusercontent.com/6749212/168477452-0b921cc1-f75e-47e7-ba93-349e13de693d.png)
 
 ## The rajini++ Language
 The following are the main code constructs supported by rajini++:
