@@ -38,9 +38,9 @@ The following are the features/commands supported by the rajinipp package:
 - The `tokenize` command tokenizes the input program and prints the tokens to the command line.
   - Example: `rajinipp tokenize path/to/program.rpp`
 
-### `shell`
+### `shell` (*unstable*)
 - The `shell` command begins an interactive shell to try out rajini++ commands.
-- **NOTE**: The shell uses a simplified parser and currently only supports a subset of the features of the full parser used to parse programs [conditional statements, loops not supported].
+- **NOTE**: The shell uses a simplified parser and currently only supports a subset of the features of the full parser used to parse programs **[conditional statements and loops not supported]**.
 - start the shell with the `rajinipp shell` command.
 Example:
   
@@ -357,3 +357,110 @@ will output the following to the console:
 Example: If-Else Statement
 x ( 5.0 ) is less than 10!
 ```
+
+### For Loop
+for loops in rajini++ has the following syntax:
+
+```
+NAA <start_number> THADAVA SONNA <end_number> THADAVA SONNA MADHRI{
+    <statements>
+}KATHAM KATHAM;
+```
+where the loop is executed from `start_number`(inclusive) to `end_number`(exclusive).
+
+**NOTE**: For loops internally use the `range(start_number, end_number)` python function.
+
+Example Program:
+
+```
+LAKSHMI START
+!! for loop example
+DOT "For Loop Example";
+AANDAVAN SOLLRAN x ARUNACHALAM SEIYARAN 5;
+DOT "Before loop: X =" x;
+DOT "Running loop from 1...10";
+NAA 1 THADAVA SONNA 10 THADAVA SONNA MADHRI{
+    x BHAJJI SAAPDU x + 1;
+}KATHAM KATHAM;
+DOT "After loop: X =" x;
+MAGIZHCHI
+```
+
+will output the following to the console: 
+
+```
+For Loop Example
+Before loop: X = 5.0
+Running loop from 1...10
+After loop: X = 14.0
+```
+
+### While Loop
+while loops in rajini++ has the following syntax:
+
+```
+BABA COUNTING STARTS <condition>{
+    <statements>
+}KATHAM KATHAM;
+```
+
+Example Program:
+
+```
+LAKSHMI START
+DOT "While Loop Example";
+AANDAVAN SOLLRAN ix ARUNACHALAM SEIYARAN 1;
+BABA COUNTING STARTS ix<=5{
+    DOT ix;
+    ix BHAJJI SAAPDU ix + 1;
+}KATHAM KATHAM;
+MAGIZHCHI
+```
+
+will output the following to the console:
+
+```
+While Loop Example
+1.0
+2.0
+3.0
+4.0
+5.0
+```
+
+### Break Statement
+- rajini++ also supports the break statement to break out of loops.
+- It is invoked with the following statement: `BLACK SHEEP;`.
+
+Example Program:
+
+```
+LAKSHMI START
+DOT "While Loop Example";
+AANDAVAN SOLLRAN ix ARUNACHALAM SEIYARAN 1;
+BABA COUNTING STARTS True{
+    DOT ix;
+    ix BHAJJI SAAPDU ix + 1;
+    EN PEAR MANICKAM ix > 5{
+        DOT "breaking out of loop...";
+        BLACK SHEEP;
+    }KATHAM KATHAM;
+}KATHAM KATHAM;
+MAGIZHCHI
+```
+
+will output the following:
+
+```
+While Loop Example
+1.0
+2.0
+3.0
+4.0
+5.0
+breaking out of loop...
+```
+#### How the Break statement works
+- Internally, the break statement in rajini++ triggers a `rajinipp.exceptions.BreakException` exception to trigger breaking out of the loop.
+- Internally, this exception is handled only by the loop statements and hence can be used only within loops(for/while).
+- If used outside a loop, this exception is uncaught and exits the program.
