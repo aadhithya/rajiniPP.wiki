@@ -106,8 +106,9 @@ will output `Hello, world! 5 + 5=10.0` to the console.
 
 ### Variables
 - rajini++ supports variables of type `boolean`,  `string` and `number`. 
+- All variables in rajini++ are globally scoped!
 
-- **NOTE**: Variable names can only contain small letters!
+- **NOTE**: Variable names can only contain small letters and underscores!
   
 #### Declaring a variable
 - whenever a variable is declared, its initial value must be set.
@@ -464,3 +465,39 @@ breaking out of loop...
 - Internally, the break statement in rajini++ triggers a `rajinipp.exceptions.BreakException` exception to trigger breaking out of the loop.
 - Internally, this exception is handled only by the loop statements and hence can be used only within loops(for/while).
 - If used outside a loop, this exception is uncaught and exits the program.
+  
+### Functions
+rajini++ supports functions (with no arguemnts) and is of the following syntax:
+
+```
+EN VAZHI THANI VAZHI <function-name>
+    <statements>
+MARAKKADHINGA
+```
+
+### Return Statement
+Functions in rajini++ also support returning values. Return statements in rajini++ is of the following form:
+
+`IDHU EPDI IRUKKU <return-val>`
+
+#### How the Return statement works
+- Internally, the break statement in rajini++ triggers a `rajinipp.exceptions.ReturnException` exception to trigger return statement in the function.
+- Internally, this exception is handled only by the functions and hence can be used only within functions.
+- If used outside a function, this exception is uncaught and exits the program.
+
+Example Program:
+
+<script src="https://gist.github.com/aadhithya/84db5b4dc83e96478316cf08b1bdd60c.js"></script>
+
+will output the following:
+
+```
+Hi from main!
+Hello from myfunc_one!
+returning ix = 100.0 to main
+Value returned from myfunc_one: 100.0`
+```
+
+### A Note on the variables in a function
+- Since variables in rajini++ are globally scoped, variables declared inside functions are accessible outside the function as well.
+
